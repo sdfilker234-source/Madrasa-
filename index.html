@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#087443" />
+  <title>কচাকাটা প্রি ক্যাডেট মাদ্রাসা (K.P.C.M)</title>
+  <link rel="manifest" href="manifest.json" />
+  <style>
+    :root {
+      --bg: #f3f7f5;
+      --card: #ffffff;
+      --primary: #087443;
+      --primary-dark: #055530;
+      --accent: #e5a910;
+      --text: #16221c;
+      --muted: #5c6d64;
+      --border: #d9e4de;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Noto Sans Bengali", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: #fff;
+      padding: 28px 20px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 1.7rem; }
+    header p { margin: 6px 0 14px; opacity: 0.95; }
+    .badge {
+      display: inline-block;
+      background: var(--accent);
+      color: #16221c;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+    nav {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: var(--primary-dark);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .container { max-width: 1060px; margin: 24px auto; padding: 0 16px 48px; }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .stat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 18px;
+      text-align: center;
+    }
+    .stat-num { font-size: 2rem; font-weight: 800; color: var(--primary-dark); }
+    .stat-label { color: var(--muted); font-size: 0.92rem; }
+    section { margin-bottom: 28px; }
+    section h2 {
+      margin: 0 0 14px;
+      font-size: 1.3rem;
+      color: var(--primary-dark);
+      border-left: 4px solid var(--accent);
+      padding-left: 10px;
+    }
+    .notice-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 12px;
+    }
+    .notice-cat {
+      display: inline-block;
+      background: #e8f5ee;
+      color: var(--primary-dark);
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+    }
+    .teachers-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+    .teacher-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      text-align: center;
+    }
+    .teacher-card img {
+      width: 92px;
+      height: 92px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid var(--primary);
+      margin-bottom: 10px;
+      background: #e6efe9;
+    }
+    .avatar-fallback {
+      width: 92px;
+      height: 92px;
+      margin: 0 auto 10px;
+      border-radius: 50%;
+      background: #e6efe9;
+      color: var(--primary-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      font-weight: 700;
+    }
+    .empty { color: var(--muted); font-size: 0.95rem; }
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      background: #fff;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <span class="badge">স্থাপিত: ২০১৭ • K.P.C.M</span>
+    <h1 id="siteName">কচাকাটা প্রি ক্যাডেট মাদ্রাসা</h1>
+    <p id="siteMotto">শিক্ষাই জাতির মেরুদন্ড</p>
+  </header>
+
+  <nav>
+    <a href="#stats">পরিসংখ্যান</a>
+    <a href="#notices">নোটিশ বোর্ড</a>
+    <a href="#teachers">শিক্ষকমণ্ডলী</a>
+    <a href="admin.html">অ্যাডমিন প্যানেল</a>
+  </nav>
+
+  <div class="container">
+    <section id="stats">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-num" id="totalStudents">০</div>
+          <div class="stat-label">মোট শিক্ষার্থী</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="totalTeachers">০</div>
+          <div class="stat-label">মোট শিক্ষক</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="sessionYear">২০২৬</div>
+          <div class="stat-label">শিক্ষাবর্ষ</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="notices">
+      <h2>নিয়মিত নোটিশ বোর্ড</h2>
+      <div id="noticesContainer">
+        <p class="empty">নোটিশ লোড হচ্ছে...</p>
+      </div>
+    </section>
+
+    <section id="teachers">
+      <h2>শিক্ষক পরিচিতি</h2>
+      <div id="teachersContainer" class="teachers-grid">
+        <p class="empty">শিক্ষক তালিকা লোড হচ্ছে...</p>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    কচাকাটা প্রি ক্যাডেট মাদ্রাসা • নায়কেরহাট, কচাকাটা, কুড়িগ্রাম
+  </footer>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+    import {
+      getFirestore, doc, onSnapshot, collection, query, orderBy
+    } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+    // admin.html-এ থাকা একই firebaseConfig এখানে বসান
+    const firebaseConfig = {
+      apiKey: "YOUR_API_KEY",
+      authDomain: "kpcm-madrasa.firebaseapp.com",
+      projectId: "kpcm-madrasa",
+      storageBucket: "kpcm-madrasa.appspot.com",
+      messagingSenderId: "YOUR_SENDER_ID",
+      appId: "YOUR_APP_ID"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    // Overview stats
+    onSnapshot(doc(db, "settings", "overview"), (snap) => {
+      if (!snap.exists()) return;
+      const d = snap.data();
+      if (d.institutionName) document.getElementById("siteName").textContent = d.institutionName;
+      if (d.institutionMotto) document.getElementById("siteMotto").textContent = d.institutionMotto;
+      document.getElementById("totalStudents").textContent = d.totalStudents ?? 0;
+      document.getElementById("totalTeachers").textContent = d.totalTeachers ?? 0;
+      if (d.sessionYear) document.getElementById("sessionYear").textContent = d.sessionYear;
+    });
+
+    // Notices
+    onSnapshot(query(collection(db, "notices"), orderBy("createdAt", "desc")), (snap) => {
+      const box = document.getElementById("noticesContainer");
+      if (snap.empty) {
+        box.innerHTML = '<p class="empty">এই মুহূর্তে কোনো নোটিশ নেই।</p>';
+        return;
+      }
+      box.innerHTML = "";
+      snap.forEach((docSnap) => {
+        const d = docSnap.data();
+        const el = document.createElement("div");
+        el.className = "notice-card";
+        el.innerHTML = `
+          <span class="notice-cat">${escapeHtml(d.category || "নোটিশ")}</span>
+          <h3 style="margin:4px 0 6px;">${escapeHtml(d.title || "")}</h3>
+          <p style="margin:0;">${escapeHtml(d.body || "")}</p>
+        `;
+        box.appendChild(el);
+      });
+    });
+
+    // Teachers
+    onSnapshot(query(collection(db, "teachers"), orderBy("createdAt", "desc")), (snap) => {
+      const box = document.getElementById("teachersContainer");
+      if (snap.empty) {
+        box.innerHTML = '<p class="empty">শিক্ষক তালিকা এখনো যুক্ত করা হয়নি।</p>';
+        return;
+      }
+      box.innerHTML = "";
+      snap.forEach((docSnap) => {
+        const d = docSnap.data();
+        const card = document.createElement("div");
+        card.className = "teacher-card";
+        const initial = (d.name || "শি").trim().charAt(0);
+        const photoHtml = d.photo
+          ? `<img src="${escapeAttr(d.photo)}" alt="${escapeAttr(d.name || "")}" />`
+          : `<div class="avatar-fallback">${escapeHtml(initial)}</div>`;
+        card.innerHTML = `
+          ${photoHtml}
+          <h3 style="margin:0 0 4px;">${escapeHtml(d.name || "")}</h3>
+          <div style="color:var(--muted);font-size:0.92rem;">${escapeHtml(d.role || "")}</div>
+        `;
+        box.appendChild(card);
+      });
+    });
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, (m) => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      }[m]));
+    }
+    function escapeAttr(str) {
+      return String(str).replace(/"/g, "&quot;");
+    }
+  </script>
+</body>
+</html>
